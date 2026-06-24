@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gym website</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <section id="introduction">
+            <h1>Iron Forge Fitness</h1>
+            <h3>Your Health = Our responsibility</h3>
+            <p>Celebrating 20 years and continuing , we are here to promise make sure that india keeps getting healthy</p>
+        </section>
+        <nav>
+            <a href="">Home</a>
+            <a href="">About</a>
+            <a href="">Membership</a>
+            <a href="">Trainers</a>
+            <a href="">Contact</a>
+        </nav>
+    </header>
+    <main>
+    <section id="about">
+        <h2>About Us</h2>
+
+        <p>Welcome to our gym, where fitness meets motivation. We provide a clean, energetic, and supportive environment designed to help you achieve your health and fitness goals. Our facility is equipped with modern cardio machines, strength-training equipment, free weights, and dedicated workout areas for all fitness levels. Whether you're looking to build muscle, lose weight, or improve overall wellness, our gym offers the tools and atmosphere you need to succeed.</p>
+    </section>
+
+    <section id="membership">
+        <h2>Membership Plans</h2>
+        <table>
+            <tr>
+                <th>Plan</th>
+                <th>Duration</th>
+                <th>Price</th>
+            </tr>
+            <tr>
+                <td>Basic</td>
+                <td>1 month</td>
+                <td>Rs. 1000</td>
+            </tr>
+            <tr>
+                <td>Standard</td>
+                <td>1 month</td>
+                <td>Rs. 2500</td>
+            </tr>
+            <tr>
+                <td>Premium</td>
+                <td>1 month</td>
+                <td>Rs. 4500</td>
+            </tr>
+        </table>
+    </section>
+
+    <section id="trainers">
+        <h2 >Our Trainers</h2  >
+        <div class="trainer">    
+        <div class="trainer-card">
+            <p>Akhilesh sir</p>
+            <p>Leg specialist</p>
+            <img src="/Day1/attack-on-titan-3840x2160-11927.jpeg" alt="Akhilesh sir" width="50" height="50">
+            <p>The best person to train you for leg exercises in the city</p>
+        </div>
+        <div class="trainer-card">
+            <p>Vishal sir</p>
+            <p>Chest specialist</p>
+            <img src="/Day1/ryuk-death-note-ai-3840x2160-14431.jpg" alt="Vishal sir" width="50" height="50">
+            <p>The best person to train you for chest exercises in the city</p>
+        </div>
+        <div class="trainer-card">
+            <p>Rahul sir</p>
+            <p>Back specialist</p>
+            <img src="/Day1/IMG_20220829_155036.jpg" alt="Rahul sir" width="50" height="50">
+            <p>The best person to train you for back exercises in the city</p>
+        </div>
+        </div>
+    </section>
+    <section id="registration">
+        <h2>Registration Form</h2>
+        <form action="">
+            <label for = "name">Name</label>
+            <input type = "text" id="name" name="name" required>
+            <br>
+            <label for = "email">Email</label>
+            <input type = "email" id="email" name="email" required>
+            <br>
+            <label for = "phone">Phone</label>
+            <input type = "tel" id="phone" name="phone" required>
+            <br>
+            <label for = "age">Age</label>
+            <input type = "number" id="age" name="age" required>
+            <br><br>
+
+            <label for="gender">Gender</label>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="Male">Male</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+            <br><br>
+
+            <label for = " goal">Goal</label>
+            <input type = "checkbox" id="weight_loss" name="goal">
+            <label for="weight loss">Weight Loss</label>
+            <input type = "checkbox" id="muscle_gain" name="goal"> 
+            <label for="muscle gain">Muscle Gain</label>
+            <input type = "checkbox" id="strength_training" name="goal"> 
+            <label for="strength training">Strength Training</label>
+            <input type = "checkbox" id="fitness" name="goal"> 
+            <label for="fitness">Fitness</label>
+            
+            <br><br>
+            <label for = "plan">Plan</label>
+            <select name="plan" id="plan" required>
+                <option value = "basic">Basic</option>
+                <option value = "standard">Standard</option>
+                <option value = "Premium">premium</option>
+            </select>
+            <label for="plan">Required</label>
+            <br><br>
+            <label for="preferred-time">Prefered workout time</label>
+            <input type="time" id="preferred-time" name="Preferred-time">
+            <br>
+            
+            <label for="medical">Medical Condition</label>
+            <textarea id="medical" name="medical" rows="4" cols="50" required></textarea>
+            <br>
+            <button type="submit">Register</button>
+
+        </form>
+    </section>
+
+    <section id="contact">
+        <h3>Contact Us</h3>
+        <a href="tel:+919752809589">Call us</a>
+        <br>
+        <a href="mailto:anshd1711@gmail.com">Email us</a>
+        <p>Address: 123 Fitness Street, City, State, ZIP</p>
+    </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Fitness Center. All rights reserved.</p>
+        <p>Iron Forge Fitness</p>
+    </footer>
+</body>
+</html>
